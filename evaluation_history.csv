@@ -1,0 +1,26 @@
+timestamp,age,monthly_income,occupation,loan_amount,loan_term_months,interest_rate_annual,credit_history,existing_loans,dti_ratio,prob_risk,risk_level,conclusion
+2026-12-15 22:43:04,24,9.0,Kinh doanh / Tự do,250.0,12,22.0,Kém (Quá hạn > 30 ngày),4,0.78,0.1558,Thấp,Có khả năng trả nợ
+2026-12-15 22:59:00,24,9.0,Kinh doanh / Tự do,250.0,12,22.0,Kém (Quá hạn > 30 ngày),4,0.78,0.9389,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-15 23:05:34,24,9.0,Kinh doanh / Tự do,250.0,12,22.0,Kém (Quá hạn > 30 ngày),4,0.78,0.9389,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-15 23:09:34,24,9.0,Kinh doanh / Tự do,250.0,12,22.0,Kém (Quá hạn > 30 ngày),4,0.78,0.9389,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-15 23:09:46,24,9.0,Kinh doanh / Tự do,250.0,12,22.0,Kém (Quá hạn > 30 ngày),4,0.78,0.9389,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-15 23:09:52,24,9.0,Kinh doanh / Tự do,250.0,12,22.0,Kém (Quá hạn > 30 ngày),4,2.0,0.9834,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-15 23:09:55,24,9.0,Kinh doanh / Tự do,250.0,12,22.0,Kém (Quá hạn > 30 ngày),4,2.0,0.9834,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-15 23:54:11,28,16.0,Nhân viên văn phòng,120.0,24,14.0,Tốt (Chưa từng trễ hạn),1,0.485,0.1137,Thấp,Có khả năng trả nợ
+2026-12-15 23:54:23,24,9.0,Kinh doanh / Tự do,250.0,12,22.0,Kém (Quá hạn > 30 ngày),4,0.78,0.7218,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-16 00:02:32,24,9.0,Kinh doanh / Tự do,280.0,12,22.0,Kém (Quá hạn > 30 ngày),4,0.78,0.801,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-16 00:03:50,31,24.0,Kỹ thuật / Công nghệ,120.0,36,11.5,Tốt (Chưa từng trễ hạn),1,0.248,0.0777,Thấp,Có khả năng trả nợ
+2026-12-16 00:25:22,31,24.0,Kỹ thuật / Công nghệ,120.0,36,11.5,Tốt (Chưa từng trễ hạn),1,0.248,0.0777,Thấp,Có khả năng trả nợ
+2026-12-16 00:34:08,24,9.0,Kinh doanh / Tự do,250.0,12,22.0,Kém (Quá hạn > 30 ngày),4,0.78,0.7941,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-16 00:36:46,31,24.0,Kỹ thuật / Công nghệ,120.0,36,11.5,Tốt (Chưa từng trễ hạn),1,0.248,0.0777,Thấp,Có khả năng trả nợ
+2026-12-16 00:37:00,31,24.0,Kỹ thuật / Công nghệ,290.0,36,11.5,Tốt (Chưa từng trễ hạn),1,0.482,0.1341,Thấp,Có khả năng trả nợ
+2026-12-16 00:37:02,31,24.0,Kỹ thuật / Công nghệ,290.0,36,11.5,Tốt (Chưa từng trễ hạn),1,0.482,0.1341,Thấp,Có khả năng trả nợ
+2026-12-16 00:37:39,31,24.0,Kỹ thuật / Công nghệ,290.0,36,11.5,Trung bình (Trễ hạn 7-30 ngày),1,0.482,0.4099,Trung bình,Cần xem xét thêm (Rủi ro trung bình)
+2026-12-16 00:41:13,40,12.0,Kinh doanh / Tự do,200.0,36,8.5,Tốt (Chưa từng trễ hạn),2,0.859,0.3073,Thấp,Có khả năng trả nợ
+2026-12-16 00:47:25,40,1000.0,Kinh doanh / Tự do,200.0,36,8.5,Tốt (Chưa từng trễ hạn),2,0.01,0.0,Thấp,Có khả năng trả nợ
+2026-12-16 00:47:57,40,1000.0,Kinh doanh / Tự do,200.0,6,8.5,Tốt (Chưa từng trễ hạn),2,0.038,0.0,Thấp,Có khả năng trả nợ
+2026-12-16 00:49:43,40,10.0,Kinh doanh / Tự do,200.0,6,8.5,Tốt (Chưa từng trễ hạn),2,2.0,0.7974,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-16 00:50:44,40,23.0,Kinh doanh / Tự do,200.0,6,8.5,Tốt (Chưa từng trễ hạn),2,1.659,0.7066,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-16 00:50:48,40,23.0,Kinh doanh / Tự do,200.0,6,8.5,Tốt (Chưa từng trễ hạn),2,1.659,0.7066,Cao,Có nguy cơ chậm hoặc không trả nợ
+2026-12-16 01:05:27,28,16.0,Nhân viên văn phòng,120.0,24,14.0,Tốt (Chưa từng trễ hạn),1,0.485,0.125,Thấp,Có khả năng trả nợ
+2026-12-16 01:18:51,28,16.0,Nhân viên văn phòng,120.0,24,14.0,Tốt (Chưa từng trễ hạn),1,0.485,0.125,Thấp,Có khả năng trả nợ

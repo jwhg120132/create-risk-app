@@ -1,0 +1,4 @@
+model,cv_auc_mean,cv_auc_std,cv_brier_mean,cv_logloss_mean,test_auc,test_brier,opt_threshold,test_recall,test_precision,test_f1,expected_cost
+Logistic Regression (Calibrated),0.8406,0.0074,0.1307,0.4224,0.8602,0.1228,0.18,0.9908,0.768,0.8653,293.0
+Random Forest (Calibrated),0.8339,0.0078,0.1343,0.4328,0.8578,0.1231,0.33,0.9736,0.807,0.8825,295.0
+HistGradientBoosting (Calibrated),0.8272,0.0074,0.1361,0.4311,0.8501,0.1279,0.26,0.9874,0.7708,0.8658,300.0
